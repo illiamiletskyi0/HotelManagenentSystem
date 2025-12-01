@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="AssignConferenceHallForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AssignOrganizerGuestForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CleaningEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CleaningForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ConferenceHallEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ConferenceHallForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="EmployeeEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="EmployeeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="EmployeeSelectionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GroupEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GroupForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GuestAssignmentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GuestEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GuestForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GuestSelectionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="KeyCardEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="KeyCardForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MaintenanceRequestEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MaintenanceRequestForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PaymentEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PaymentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ReservationEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ReservationForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="RoomEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="RoomForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ServiceEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ServiceForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ServiceSelectionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="WorkShiftEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="WorkShiftForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
